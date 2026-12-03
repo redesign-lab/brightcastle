@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bright Castle mark">
+  <title>Bright Castle mark</title>
+  <g>
+    <path d="M17 21V12h6v9h6v-9h6v9h6v-9h6v9h6v35H17z" fill="#0E4A4A"/>
+    <path d="M27 56V43a5 5 0 0 1 10 0v13z" fill="#FBF8F2"/>
+    <rect x="17" y="57.2" width="30" height="1.8" fill="#C8A34A"/>
+    <path d="M51 9.5l2.3 4.8 4.8 2.1-4.8 2.1-2.3 4.8-2.3-4.8-4.8-2.1 4.8-2.1z" fill="#C8A34A"/>
+  </g>
+</svg>
